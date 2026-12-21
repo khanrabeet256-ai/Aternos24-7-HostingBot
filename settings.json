@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "MC.Bot",
   "bot-account": {
-    "username": "YourBotUsername",
-    "password": "",
-    "type": "offline"
+    "username": "MC.bot",
+    "password": "mcbot123",
+    "type": "online"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
-    "version": "",
+    "ip": "GLINTMC.aternos.me",
+    "port": 60264,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
@@ -82,6 +82,6 @@
   },
   "chat": {
     "respond": true,
-    "tpWhitelist": ["YourMinecraftUsername"]
+    "tpWhitelist": ["RUDEbhaiOP"]
   }
 }
