@@ -1,12 +1,26 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "YourBotUsername",
-    "password": "",
-    "type": "offline"
+    "username": "GLINT.BOT",
+    "password": "bot12345",
+    "type": "online"
   },
   "server": {
-    "ip": "your.server.ip",
+    "ip": "glintmc.aternos.me"bot-account": {
+  "username": "glint.bot"
+}
+
+"server": {
+  "ip": "glintmc.aternos.me",
+  "port": 60246
+}
+
+"utils": {
+  "auto-auth": {
+    "enabled": true,
+    "password": "YourAuthPassword"
+  }
+",
     "port": 25565,
     "version": "",
     "try-creative": false
